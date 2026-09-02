@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Abhishek Kumar</h1>
-<h3 align="center">Computer Science Undergrad @ IIT (BHU) Varanasi 🎓 | Competitive Programmer 🚀</h3>
+<h1 align="center">Hi , I'm Abhishek Kumar</h1>
+<h3 align="center">Computer Science Undergrad @ IIT (BHU) Varanasi  | Competitive Programmer </h3>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Software+Engineer;Competitive+Programmer;C%2B%2B+%26+Python+Developer" alt="Typing SVG" /></a>
@@ -12,16 +12,16 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
-- 🎓 Pursuing B.Tech in **Computer Science and Engineering at IIT (BHU), Varanasi** (2024 - 2028).
-- 🏆 **Competitive Programmer**: Specialist on Codeforces (Rating: 1475) & Solved 620+ problems across platforms.
-- 💻 I love building impactful projects, like **Secure Digital ID Systems**, **Telemedicine Platforms**, and **Home Automation**.
-- 🌱 I’m currently focused on **Data Structures & Algorithms** and **Software Development**.
+-  Pursuing B.Tech in **Computer Science and Engineering at IIT (BHU), Varanasi** (2024 - 2028).
+-  **Competitive Programmer**: Specialist on Codeforces (Rating: 1475) & Solved 620+ problems across platforms.
+-  I love building impactful projects, like **Secure Digital ID Systems**, **Telemedicine Platforms**, and **Home Automation**.
+-  I’m currently focused on **Data Structures & Algorithms** and **Software Development**.
 
 ---
 
-### 🛠️ Languages and Tools
+###  Languages and Tools
 
 <p align="left">
   <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
@@ -37,7 +37,7 @@
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <p align="center">
   <a href="https://github.com/Angry-panda-Abhi">
