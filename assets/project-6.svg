@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 136" width="100%" role="img" aria-label="APEX HEALTH">
+  <defs>
+    <radialGradient id="tile-glow-5" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#4B72C4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile-scan-5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4B72C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4B72C4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-tile-frame-5">
+      <rect x="0" y="0" width="328" height="136"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="328" height="136" fill="#000000"/>
+  <g clip-path="url(#clip-tile-frame-5)">
+    <circle cx="0" cy="0" r="150" fill="url(#tile-glow-5)">
+      <animate attributeName="cx" values="40;288;40" dur="8s" begin="3.75s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="20;116;20" dur="8s" begin="3.75s" repeatCount="indefinite"/>
+    </circle>
+    <defs><clipPath id="clip-proj-5"><rect x="0" y="0" width="328.00" height="136.00"/></clipPath></defs><g clip-path="url(#clip-proj-5)"><line x1="44.00" y1="0" x2="44.00" y2="136.00" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="-595.19" x2="328.00" y2="-923.19" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="-123.79" x2="328.00" y2="-451.79" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="347.62" x2="328.00" y2="19.62" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="819.02" x2="328.00" y2="491.02" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="1290.43" x2="328.00" y2="962.43" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/></g>
+    <rect x="-140" y="134" width="140" height="1.5" fill="url(#tile-scan-5)">
+      <animate attributeName="x" values="-140;328" dur="4.5s" begin="3.75s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <circle cx="308" cy="18" r="2.2" fill="#7EA6F8">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" begin="3.75s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="82.9" y="38.0" width="162.2" height="34.0" fill="#E8E8E8"/><text x="164.0" y="62.0" text-anchor="middle" fill="#000000" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3.5">APEX HEALTH</text>
+  <text x="164.0" y="91.0" text-anchor="middle" fill="#8A8A8A" font-family="Georgia, 'Times New Roman', Times, serif" font-size="11.5" letter-spacing="0.2">Python</text>
+  <rect x="0.5" y="0.5" width="327" height="135" fill="none" stroke="#1D1D1D" stroke-width="1"/>
+</svg>

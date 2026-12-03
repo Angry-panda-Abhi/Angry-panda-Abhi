@@ -1,0 +1,99 @@
+{
+  "brand": "ABHISHEK",
+  "navRight": "IIT BHU · CSE",
+  "githubUsername": "Angry-panda-Abhi",
+  "codeforcesHandle": "100_Abhi",
+  "leetcodeHandle": "100_Abhi",
+  "heroGhostTexts": [
+    "Creative Systems",
+    "IIT BHU Varanasi"
+  ],
+  "statementLines": [
+    "ABHISHEK",
+    "Computer Science Engineering",
+    "IIT BHU Varanasi"
+  ],
+  "workHeading": "REPOSITORIES",
+  "pinnedRepos": [
+    "Gyropad",
+    "NiveshKavach",
+    "facial-analysis-pipeline",
+    "voice-controlled-home-automation",
+    "IIT-BHU-digital-id-project",
+    "Apex-Health"
+  ],
+  "projects": [
+    {
+      "name": "GYROPAD",
+      "style": "spaced",
+      "subtitle": "JavaScript",
+      "url": "https://github.com/Angry-panda-Abhi/Gyropad",
+      "mark": "circle-wave"
+    },
+    {
+      "name": "NiveshKavach",
+      "style": "serif",
+      "subtitle": "TypeScript",
+      "url": "https://github.com/Angry-panda-Abhi/NiveshKavach",
+      "mark": "diamond"
+    },
+    {
+      "name": "FACIAL PIPELINE",
+      "style": "bold-sans",
+      "subtitle": "MediaPipe & DeepFace · Python",
+      "url": "https://github.com/Angry-panda-Abhi/facial-analysis-pipeline",
+      "mark": "asterisk"
+    },
+    {
+      "name": "VOICE HOME",
+      "style": "thin-sans",
+      "subtitle": "Home Automation · Python",
+      "url": "https://github.com/Angry-panda-Abhi/voice-controlled-home-automation",
+      "mark": "none"
+    },
+    {
+      "name": "DIGITAL ID",
+      "style": "mono-tag",
+      "subtitle": "IIT BHU · HTML",
+      "url": "https://github.com/Angry-panda-Abhi/IIT-BHU-digital-id-project",
+      "mark": "angle"
+    },
+    {
+      "name": "APEX HEALTH",
+      "style": "boxed",
+      "subtitle": "Python",
+      "url": "https://github.com/Angry-panda-Abhi/Apex-Health",
+      "mark": "none"
+    }
+  ],
+  "stackHeading": "LANGUAGES & TOOLS",
+  "baseTools": ["C++ / C", "Flask", "PostgreSQL"],
+  "stackItems": [
+    { "label": "C++ / C", "style": "spaced" },
+    { "label": "Python", "style": "serif" },
+    { "label": "TYPESCRIPT", "style": "bold-sans" },
+    { "label": "JavaScript", "style": "thin-sans" },
+    { "label": "FLASK", "style": "boxed" },
+    { "label": "POSTGRESQL", "style": "mono-tag" }
+  ],
+  "contacts": [
+    {
+      "id": "github",
+      "label": "GitHub · Angry-panda-Abhi",
+      "url": "https://github.com/Angry-panda-Abhi",
+      "pill": true
+    },
+    {
+      "id": "codeforces",
+      "label": "Codeforces · 100_Abhi",
+      "url": "https://codeforces.com/profile/100_Abhi",
+      "pill": false
+    },
+    {
+      "id": "leetcode",
+      "label": "LeetCode · 100_Abhi",
+      "url": "https://leetcode.com/100_Abhi",
+      "pill": false
+    }
+  ]
+}

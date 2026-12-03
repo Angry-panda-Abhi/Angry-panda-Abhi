@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 136" width="100%" role="img" aria-label="VOICE HOME">
+  <defs>
+    <radialGradient id="tile-glow-3" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#4B72C4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile-scan-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4B72C4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4B72C4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-tile-frame-3">
+      <rect x="0" y="0" width="328" height="136"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="328" height="136" fill="#000000"/>
+  <g clip-path="url(#clip-tile-frame-3)">
+    <circle cx="0" cy="0" r="150" fill="url(#tile-glow-3)">
+      <animate attributeName="cx" values="40;288;40" dur="8s" begin="2.25s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="20;116;20" dur="8s" begin="2.25s" repeatCount="indefinite"/>
+    </circle>
+    <defs><clipPath id="clip-proj-3"><rect x="0" y="0" width="328.00" height="136.00"/></clipPath></defs><g clip-path="url(#clip-proj-3)"><line x1="52.00" y1="0" x2="52.00" y2="136.00" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="-866.00" x2="328.00" y2="-1194.00" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="-394.60" x2="328.00" y2="-722.60" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="76.81" x2="328.00" y2="-251.19" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="548.21" x2="328.00" y2="220.21" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/><line x1="0" y1="1019.62" x2="328.00" y2="691.62" stroke="#B5B5B5" stroke-opacity="0.24" stroke-width="1"/></g>
+    <rect x="-140" y="134" width="140" height="1.5" fill="url(#tile-scan-3)">
+      <animate attributeName="x" values="-140;328" dur="4.5s" begin="2.25s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <circle cx="308" cy="18" r="2.2" fill="#7EA6F8">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" begin="2.25s" repeatCount="indefinite"/>
+  </circle>
+  <text x="164.0" y="61.0" text-anchor="middle" fill="#FFFFFF" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="200" letter-spacing="2.5">VOICE HOME</text>
+  <text x="164.0" y="91.0" text-anchor="middle" fill="#8A8A8A" font-family="Georgia, 'Times New Roman', Times, serif" font-size="11.5" letter-spacing="0.2">Home Automation · Python</text>
+  <rect x="0.5" y="0.5" width="327" height="135" fill="none" stroke="#1D1D1D" stroke-width="1"/>
+</svg>
