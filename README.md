@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Angry-panda-Abhi/Gyropad"><img src="./assets/project-1.svg" width="32.8%" alt="GYROPAD"/></a> <a href="https://github.com/Angry-panda-Abhi/NiveshKavach"><img src="./assets/project-2.svg" width="32.8%" alt="NiveshKavach"/></a> <a href="https://github.com/Angry-panda-Abhi/facial-analysis-pipeline"><img src="./assets/project-3.svg" width="32.8%" alt="FACIAL ANALYSIS"/></a>
+  <a href="https://github.com/Angry-panda-Abhi/Gameplay"><img src="./assets/project-1.svg" width="32.8%" alt="GAMEPLAY"/></a> <a href="https://github.com/Angry-panda-Abhi/NiveshKavach"><img src="./assets/project-2.svg" width="32.8%" alt="NiveshKavach"/></a> <a href="https://github.com/Angry-panda-Abhi/facial-analysis-pipeline"><img src="./assets/project-3.svg" width="32.8%" alt="FACIAL ANALYSIS"/></a>
 </p>
 
 <p align="center">
