@@ -15,5 +15,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Angry-panda-Abhi"><img src="./assets/contact-github.svg" width="32.8%" alt="GitHub · 8 Repos"/></a> <a href="https://codeforces.com/profile/100_Abhi"><img src="./assets/contact-codeforces.svg" width="32.8%" alt="Codeforces · 1475"/></a> <a href="https://leetcode.com/100_Abhi"><img src="./assets/contact-leetcode.svg" width="32.8%" alt="LeetCode · 100_Abhi"/></a>
+  <a href="https://github.com/Angry-panda-Abhi"><img src="./assets/contact-github.svg" width="32.8%" alt="GitHub · 8 Repos"/></a> <a href="https://codeforces.com/profile/100_Abhi"><img src="./assets/contact-codeforces.svg" width="32.8%" alt="Codeforces · 1511"/></a> <a href="https://leetcode.com/100_Abhi"><img src="./assets/contact-leetcode.svg" width="32.8%" alt="LeetCode · 100_Abhi"/></a>
 </p>
